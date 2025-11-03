@@ -39,6 +39,7 @@ project:
   toc:
     - file: index.md                      # the landing page
     - file: content/1_intro.md
+    - file: content/my-file.md
     - file: content/2_cheat_sheet.md
     - file: content/lessons/your_turn.md          # dropdown menu
       children:
